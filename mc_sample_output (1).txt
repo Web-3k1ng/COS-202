@@ -1,0 +1,22 @@
+MATHEMATICAL CALCULATOR
+1 = Addition
+2 = Subtraction
+3 = Multiplication
+4 = Division
+5 = Integer Division
+6 = Power
+7 = Modulus
+C = Clear
+OFF = Exit
+
+Enter operation: First number: Second number: Result = 8.0
+
+Enter operation: Result cleared
+
+Enter operation: First number: Second number: Result = 56.0
+
+Enter operation: First number: Second number: Cannot divide by zero
+
+Enter operation: First number: Second number: Result = 8.0
+
+Enter operation: 

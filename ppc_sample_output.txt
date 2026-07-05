@@ -1,0 +1,15 @@
+PERSONAL POCKET CGPA CALCULATOR
+How many courses: 
+Course 1
+Credit unit: Score (0-100): Grade: A
+
+Course 2
+Credit unit: Score (0-100): Grade: C
+
+Course 3
+Credit unit: Score (0-100): Grade: F
+
+Total Units: 7
+Total Points: 21
+GPA = 3.0
+Class: Second Class Lower
